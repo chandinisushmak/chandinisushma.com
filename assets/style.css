@@ -277,3 +277,43 @@ button:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* ---------- case study pages (Swiftr) ---------- */
+
+.back {
+  display: inline-block;
+  margin-bottom: 22px;
+  color: var(--ash);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+.back:hover { color: var(--plum); }
+
+.case-hero { padding-bottom: 36px; }
+.case-hero h1 { max-width: 18ch; }
+.case-hero .tags { color: var(--ash); font-size: 0.95rem; margin: 0 0 28px; }
+.case-hero .cover {
+  max-width: 360px;
+  background: #fff6d6;
+  border-radius: 3px;
+  padding: 18px;
+}
+
+figure.shot {
+  margin: 0 0 22px;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: var(--paper-raised);
+  overflow: hidden;
+}
+figure.shot img { width: 100%; height: auto; margin: 0 auto; }
+figure.shot.narrow img { max-width: 360px; }
+
+.shot-pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 22px;
+  align-items: start;
+}
+.shot-pair figure.shot { margin: 0; }
+.shot-pair figure.shot img { max-width: 320px; }
